@@ -10,8 +10,8 @@ window.RR = {
   // The big card at the top. Swap this each time a new video goes up.
   featured: {
     label: "Newest video",
-    title: "A Bulldozer Showed Up and Cleared Our Land in One Day",
-    youtubeId: "WOLhR7B_Vq4"
+    title: "What 5 Years of Living in a School Bus Really Looks Like (Full Tiny Home Tour)",
+    youtubeId: "tjEm59N8Ccs"
   },
 
   // Optional banner for a sale, code or announcement. Set to null to hide it.
@@ -27,8 +27,8 @@ window.RR = {
   ],
 
   moreVideos: [
-    { title: "After 4 Years of Bus Life, We Might Buy 14 Acres of Old Coal Land", youtubeId: "3dPMRI2jMPo" },
-    { title: "The Ultimate Outdoor Gear and Camping Gift Guide", youtubeId: "okVl3IZScV4" }
+    { title: "A Bulldozer Showed Up and Cleared Our Land in One Day", youtubeId: "WOLhR7B_Vq4" },
+    { title: "After 4 Years of Bus Life, We Might Buy 14 Acres of Old Coal Land", youtubeId: "3dPMRI2jMPo" }
   ],
 
   // Shown first, as big buttons.
