@@ -7,7 +7,7 @@
    (add ?draft=1 to the address) and is hidden from brands.
    ============================================================ */
 window.RRP = {
-  asOf: "December 5, 2026",
+  asOf: "December 7, 2026",
   contact: "heythere@remoteramblers.com",
 
   lead: "Four years living in a school bus we converted ourselves. Now we're building an off-grid homestead on 14 acres of raw land in the South, and filming every step.",
@@ -23,32 +23,33 @@ window.RRP = {
   // and set: kitPdf: "remote-ramblers-media-kit.pdf"
   kitPdf: "",
 
-  // Headline numbers. Refreshed every two weeks by the "rr-media-numbers" scheduled task.
-  // Dec 5 2026 sources:
-  //   YouTube Studio, 28 days to Dec 4: 53.9K views, 1,409 subscribers
-  //   Metricool, 30 days Nov 5 - Dec 4: Instagram 133.9K views, Facebook page 317.8K views, TikTok 38.3K views
-  //   Brandi's Facebook profile (Creator Dashboard, 28 days to Dec 4): 7K views, 2.2K followers
-  //   53.9K + 133.9K + 317.8K + 38.3K + 7K = 550.9K
-  //   The Facebook page figure includes one reel that took off on Dec 2-3 (216K views in two days).
+  // Headline numbers. Refreshed monthly on the 5th by the "rr-media-numbers" scheduled task
+  // (this one is an extra refresh Brandi asked for on Dec 7 2026).
+  // Dec 7 2026 sources:
+  //   YouTube Studio, 28 days Nov 9 - Dec 6: 61.0K views, 1,469 subscribers
+  //   Metricool, 30 days Nov 7 - Dec 6: Instagram 143.7K views, Facebook page 373.1K views, TikTok 38.4K views
+  //   Brandi's Facebook profile (Creator Dashboard, 28 days Nov 9 - Dec 6): 7K views, 2.2K followers
+  //   61.0K + 143.7K + 373.1K + 38.4K + 7K = 623.2K, shown as 620K
+  //   The Facebook page figure includes two reels that took off: Dec 2-3 (216K views) and Dec 6 (50.8K in a day).
   stats: [
-    { big: "550K", label: "Monthly views", note: "YouTube, Instagram, Facebook, TikTok" },
-    { big: "10.8K", label: "Followers", note: "across five accounts" },
-    { big: "1,409", label: "YouTube", note: "subscribers" },
-    { big: "2,905", label: "Instagram", note: "" },
-    { big: "2,126", label: "TikTok", note: "" },
-    { big: "2,182", label: "Facebook page", note: "Remote Ramblers" },
+    { big: "620K", label: "Monthly views", note: "YouTube, Instagram, Facebook, TikTok" },
+    { big: "11.3K", label: "Followers", note: "across five accounts" },
+    { big: "1,469", label: "YouTube", note: "subscribers" },
+    { big: "2,923", label: "Instagram", note: "" },
+    { big: "2,131", label: "TikTok", note: "" },
+    { big: "2,605", label: "Facebook page", note: "Remote Ramblers" },
     // Brandi's public creator profile. Every Remote Ramblers video is cross-posted there.
     { big: "2.2K", label: "Facebook profile", note: "Brandi, every video cross-posted" }
   ],
 
-  // From YouTube Studio, 28 days to Dec 4 2026.
+  // From YouTube Studio, 28 days to Dec 6 2026.
   audience: [
     { big: "25–44", text: "Nearly half of our YouTube viewers. Peak buying years for tools, vehicles and land." },
-    { big: "54%", text: "Of our YouTube viewers are men; 46% are women." },
-    { big: "23%", text: "Of YouTube watch time is on a TV. People sit down and watch us like a show." },
-    { big: "98%", text: "New viewers each month. Our videos reach well beyond our subscribers." }
+    { big: "52%", text: "Of our YouTube viewers are men; 48% are women." },
+    { big: "60%", text: "Of YouTube watch time is on a TV. People sit down and watch us like a show." },
+    { big: "97%", text: "New viewers each month. Our videos reach well beyond our subscribers." }
   ],
-  audienceNote: "Top countries: United States, United Kingdom, Canada. Source: YouTube Studio, 28 days to Dec 4, 2026.",
+  audienceNote: "Top countries: United States, United Kingdom, Canada. Source: YouTube Studio, 28 days to Dec 6, 2026.",
 
   // The stories we tell well. Plus-size is one of four, not the headline.
   angles: [
