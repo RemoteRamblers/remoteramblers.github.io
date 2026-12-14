@@ -71,8 +71,7 @@ window.RRP = {
     { kind: "Our channel", youtubeId: "WOLhR7B_Vq4", title: "A Bulldozer Showed Up and Cleared Our Land in One Day" },
     { kind: "Our channel", youtubeId: "SMr4luXNR-0", title: "DIY Compost Toilet: Skoolie Edition" },
     { kind: "Our channel", youtubeId: "okVl3IZScV4", title: "The Ultimate Outdoor Gear and Camping Gift Guide" },
-    // TODO: the CompoCloset Cuddy review. Paste the YouTube ID (the part after youtu.be/).
-    { kind: "Brand work", youtubeId: "", title: "CompoCloset Cuddy review", todo: "YouTube ID of the Cuddy review" },
+    { kind: "Brand work", youtubeId: "wSGHQ0eVCd4", title: "CompoCloset Cuddy review" },
     // TODO: a Helinox piece (Baja or the land).
     { kind: "Brand work", youtubeId: "", title: "Helinox", todo: "YouTube ID of a Helinox video, or tell Claude it's on Instagram/TikTok only" },
     // TODO: a Lectric piece.
