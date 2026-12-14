@@ -7,7 +7,7 @@
    (add ?draft=1 to the address) and is hidden from brands.
    ============================================================ */
 window.RRP = {
-  asOf: "December 7, 2026",
+  asOf: "December 14, 2026",
   contact: "heythere@remoteramblers.com",
 
   lead: "Four years living in a school bus we converted ourselves. Now we're building an off-grid homestead on 14 acres of raw land in the South, and filming every step.",
@@ -24,32 +24,34 @@ window.RRP = {
   kitPdf: "",
 
   // Headline numbers. Refreshed monthly on the 5th by the "rr-media-numbers" scheduled task
-  // (this one is an extra refresh Brandi asked for on Dec 7 2026).
-  // Dec 7 2026 sources:
-  //   YouTube Studio, 28 days Nov 9 - Dec 6: 61.0K views, 1,469 subscribers
-  //   Metricool, 30 days Nov 7 - Dec 6: Instagram 143.7K views, Facebook page 373.1K views, TikTok 38.4K views
-  //   Brandi's Facebook profile (Creator Dashboard, 28 days Nov 9 - Dec 6): 7K views, 2.2K followers
-  //   61.0K + 143.7K + 373.1K + 38.4K + 7K = 623.2K, shown as 620K
-  //   The Facebook page figure includes two reels that took off: Dec 2-3 (216K views) and Dec 6 (50.8K in a day).
+  // (this one is an extra refresh Brandi asked for on Dec 14 2026).
+  // Dec 14 2026 sources:
+  //   YouTube Studio, 28 days Nov 16 - Dec 13: 84,059 views, 1,605 subscribers
+  //   Metricool, 30 days Nov 14 - Dec 13: Instagram 143.9K views, Facebook page 638.9K views, TikTok 39.3K views
+  //   Brandi's Facebook profile (Creator Dashboard, 30 days Nov 14 - Dec 13): 7K views, 2.2K followers
+  //   84.1K + 143.9K + 638.9K + 39.3K + 7K = 913.2K, shown as 910K
+  //   The Facebook page figure is mostly reels that took off Dec 2-11 (170K on Dec 3, 40K-63K a day Dec 6-11).
+  //   Followers: 1,605 + 2,931 + 2,145 + 4,308 + 2.2K = 13.2K
   stats: [
-    { big: "620K", label: "Monthly views", note: "YouTube, Instagram, Facebook, TikTok" },
-    { big: "11.3K", label: "Followers", note: "across five accounts" },
-    { big: "1,469", label: "YouTube", note: "subscribers" },
-    { big: "2,923", label: "Instagram", note: "" },
-    { big: "2,131", label: "TikTok", note: "" },
-    { big: "2,605", label: "Facebook page", note: "Remote Ramblers" },
+    { big: "910K", label: "Monthly views", note: "YouTube, Instagram, Facebook, TikTok" },
+    { big: "13.2K", label: "Followers", note: "across five accounts" },
+    { big: "1,605", label: "YouTube", note: "subscribers" },
+    { big: "2,931", label: "Instagram", note: "" },
+    { big: "2,145", label: "TikTok", note: "" },
+    { big: "4,308", label: "Facebook page", note: "Remote Ramblers" },
     // Brandi's public creator profile. Every Remote Ramblers video is cross-posted there.
     { big: "2.2K", label: "Facebook profile", note: "Brandi, every video cross-posted" }
   ],
 
-  // From YouTube Studio, 28 days to Dec 6 2026.
+  // From YouTube Studio, 28 days to Dec 13 2026 (views by age: 25-34 14.5%, 35-44 14.9%,
+  // 45-54 14.4%, 55-64 21.8%, 65+ 26.4%; the 5-year bus tour pulled in an older, TV-watching audience).
   audience: [
-    { big: "25–44", text: "Nearly half of our YouTube viewers. Peak buying years for tools, vehicles and land." },
-    { big: "52%", text: "Of our YouTube viewers are men; 48% are women." },
-    { big: "60%", text: "Of YouTube watch time is on a TV. People sit down and watch us like a show." },
-    { big: "97%", text: "New viewers each month. Our videos reach well beyond our subscribers." }
+    { big: "55+", text: "Nearly half of our YouTube viewers (48%). The years people buy RVs, land and the gear to live on it." },
+    { big: "65%", text: "Of our YouTube viewers are women; 35% are men." },
+    { big: "67%", text: "Of YouTube watch time is on a TV. People sit down and watch us like a show." },
+    { big: "96%", text: "New viewers each month. Our videos reach well beyond our subscribers." }
   ],
-  audienceNote: "Top countries: United States, United Kingdom, Canada. Source: YouTube Studio, 28 days to Dec 6, 2026.",
+  audienceNote: "Top countries: United States, United Kingdom, Canada. Source: YouTube Studio, 28 days to Dec 13, 2026.",
 
   // The stories we tell well. Plus-size is one of four, not the headline.
   angles: [
